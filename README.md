@@ -32,6 +32,24 @@ I build AI-powered apps from start to finish: the model, the logic behind it and
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
+**Agents, MCP and safety**
+
+- **Agents:** LangChain, LangGraph, tool calling, multi-agent workflows
+- **MCP (Model Context Protocol):** building MCP servers and connecting tools to AI apps
+- **Guardrails:** input and output checks, prompt injection defence, PII filtering, Guardrails AI, NeMo Guardrails
+- **Middleware:** LangChain agent middleware, FastAPI middleware, logging, rate limiting, retries, human approval
+
+**Databases**
+
+- **Vector databases:** Pinecone, Chroma, FAISS, Qdrant, Weaviate, pgvector
+- **SQL and NoSQL:** PostgreSQL, MySQL, MongoDB, Redis
+
+**Tools**
+
+- **Backend:** FastAPI, REST APIs
+- **Data and ML:** Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch
+- **Deployment and monitoring:** Git, GitHub Actions, Docker, LangSmith
+
 ## 📌 Featured projects
 
 | Project | What it does |
