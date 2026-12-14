@@ -2,7 +2,15 @@
 
 ### AI Full Stack Developer | Data Scientist
 
-I build AI-powered apps from start to finish: the model, the logic behind it and the web interface people use.
+## 👨‍💻 About me
+
+I’m a Full Stack AI Developer who turns ideas into working AI products. I handle the whole journey: understanding the problem, preparing the data, building the model or AI agent, connecting it to a backend and giving it a clean web interface.
+
+My work covers two areas. The first is **machine learning and deep learning**, such as predicting customer churn, forecasting sales and analysing text. The second is **generative AI**, such as chatbots that answer from your own documents (RAG) and agents that use tools to complete tasks, built with LangChain, LangGraph, OpenAI and Anthropic.
+
+I also care about what happens after the demo. Guardrails help keep answers safe and on topic, middleware handles logging, retries and limits, and vector databases help the AI find the right information quickly.
+
+My goal is simple: build AI that solves a real problem and is easy to use.
 
 ## 🚀 What I do
 
